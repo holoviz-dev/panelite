@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.068327Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:04:01.984939Z",
+      "mimetype": null,
+      "name": "toga.ipynb",
+      "path": "how_to/desktop_or_mobile/toga.ipynb",
+      "size": 10995,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.068182Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:04:01.984379Z",
+      "mimetype": null,
+      "name": "pywebview.ipynb",
+      "path": "how_to/desktop_or_mobile/pywebview.ipynb",
+      "size": 7004,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-01T11:04:10.068327Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-01T11:04:10.068327Z",
+  "mimetype": null,
+  "name": "desktop_or_mobile",
+  "path": "how_to/desktop_or_mobile",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

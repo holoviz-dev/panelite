@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.091065Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:04:02.208754Z",
+      "mimetype": null,
+      "name": "Notifications.ipynb",
+      "path": "reference/classic/global/Notifications.ipynb",
+      "size": 6386,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-01T11:04:10.091065Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-01T11:04:10.091065Z",
+  "mimetype": null,
+  "name": "global",
+  "path": "reference/classic/global",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

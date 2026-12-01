@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.072251Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:04:02.120134Z",
+      "mimetype": null,
+      "name": "dynamic_tabs.ipynb",
+      "path": "how_to/layout/examples/dynamic_tabs.ipynb",
+      "size": 9868,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-01T11:04:10.072251Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-01T11:04:10.072251Z",
+  "mimetype": null,
+  "name": "examples",
+  "path": "how_to/layout/examples",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

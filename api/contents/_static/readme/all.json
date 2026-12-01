@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.036637Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:03:43.446928Z",
+      "mimetype": "image/webp",
+      "name": "execution-light.webp",
+      "path": "_static/readme/execution-light.webp",
+      "size": 52874,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.036415Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:03:43.445485Z",
+      "mimetype": "image/webp",
+      "name": "execution-dark.webp",
+      "path": "_static/readme/execution-dark.webp",
+      "size": 53324,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.037015Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:03:43.446928Z",
+      "mimetype": "image/webp",
+      "name": "hero-light.webp",
+      "path": "_static/readme/hero-light.webp",
+      "size": 29290,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.036843Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:03:43.446928Z",
+      "mimetype": "image/webp",
+      "name": "hero-dark.webp",
+      "path": "_static/readme/hero-dark.webp",
+      "size": 28962,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-01T11:04:10.037015Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-01T11:04:10.037015Z",
+  "mimetype": null,
+  "name": "readme",
+  "path": "_static/readme",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

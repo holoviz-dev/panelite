@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.065502Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:04:02.110665Z",
+      "mimetype": null,
+      "name": "create_custom_widget.ipynb",
+      "path": "how_to/custom_components/python/create_custom_widget.ipynb",
+      "size": 8723,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-01T11:04:10.065502Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-01T11:04:10.065502Z",
+  "mimetype": null,
+  "name": "python",
+  "path": "how_to/custom_components/python",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

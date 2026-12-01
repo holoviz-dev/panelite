@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.077563Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:04:02.051838Z",
+      "mimetype": null,
+      "name": "control_flow.ipynb",
+      "path": "how_to/pipeline/control_flow.ipynb",
+      "size": 9901,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.077714Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:04:02.055664Z",
+      "mimetype": null,
+      "name": "pipeline_layout.ipynb",
+      "path": "how_to/pipeline/pipeline_layout.ipynb",
+      "size": 5029,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.077853Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:04:02.053869Z",
+      "mimetype": null,
+      "name": "simple_pipeline.ipynb",
+      "path": "how_to/pipeline/simple_pipeline.ipynb",
+      "size": 10906,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-01T11:04:10.077403Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-01T11:04:02.054664Z",
+      "mimetype": null,
+      "name": "complex_pipeline.ipynb",
+      "path": "how_to/pipeline/complex_pipeline.ipynb",
+      "size": 7956,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-01T11:04:10.077853Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-01T11:04:10.077853Z",
+  "mimetype": null,
+  "name": "pipeline",
+  "path": "how_to/pipeline",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
